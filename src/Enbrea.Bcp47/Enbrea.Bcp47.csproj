@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <Product>Enbrea.Bcp47</Product>
     <Description>A .NET implementation of IETF BCP 47 for parsing, validating, inspecting, normalizing, and matching language tags and language ranges.</Description>
     <Authors>STÜBER SYSTEMS GmbH</Authors>

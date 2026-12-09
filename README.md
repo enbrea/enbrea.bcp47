@@ -15,7 +15,7 @@ This repository contains two packages:
 
 The core package provides BCP 47 functionality without requiring registry data.
 
-+ Supports `.NET 10`, `.NET 9`, and `.NET 8`.
++ Supports `.NET 11` and `.NET 10`.
 + Implements the language tag grammar defined by [RFC 5646](https://datatracker.ietf.org/doc/html/rfc5646).
 + Implements language ranges and matching as defined by [RFC 4647](https://datatracker.ietf.org/doc/html/rfc4647).
 + Parses language tags into strongly typed components.
